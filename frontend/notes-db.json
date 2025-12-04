@@ -1,0 +1,94 @@
+{
+  "notes": [
+    {
+      "id": "1764774614390",
+      "title": "Full stack developement QB",
+      "description": "Question bank of full stack developement",
+      "subjectId": "cs101",
+      "subjectName": "Introduction to Computer Science",
+      "subjectCode": "CS101",
+      "fileName": "FULL STACK DEVELOPMENT QUESTION BANK_2.pdf",
+      "storedFileName": "1764774614377-667124568.pdf",
+      "fileUrl": "http://localhost:3000/uploads/1764774614377-667124568.pdf",
+      "fileSize": 403584,
+      "fileType": "application/pdf",
+      "uploadDate": "2025-12-03",
+      "uploadTime": "2025-12-03T15:10:14.390Z",
+      "downloadCount": 1
+    },
+    {
+      "id": "1764774681710",
+      "title": "Maths",
+      "description": "aksjdkajdkad",
+      "subjectId": "math201",
+      "subjectName": "Calculus I",
+      "subjectCode": "MATH201",
+      "fileName": "Assignment Format.docx",
+      "storedFileName": "1764774681702-535636544.docx",
+      "fileUrl": "http://localhost:3000/uploads/1764774681702-535636544.docx",
+      "fileSize": 60754,
+      "fileType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "uploadDate": "2025-12-03",
+      "uploadTime": "2025-12-03T15:11:21.710Z",
+      "downloadCount": 1
+    },
+    {
+      "id": "1764848741102",
+      "title": "Maths Notes",
+      "description": "sdjfhsjdf",
+      "subjectId": "math201",
+      "subjectName": "Calculus I",
+      "subjectCode": "MATH201",
+      "fileName": "ADITYA SINGH.pdf",
+      "storedFileName": "1764848741094-576332726.pdf",
+      "fileUrl": "http://localhost:3000/uploads/1764848741094-576332726.pdf",
+      "fileSize": 90213,
+      "fileType": "application/pdf",
+      "uploadDate": "2025-12-04",
+      "uploadTime": "2025-12-04T11:45:41.103Z",
+      "downloadCount": 2
+    }
+  ],
+  "subjects": [
+    {
+      "id": "cs101",
+      "code": "CS101",
+      "name": "Introduction to Computer Science",
+      "description": "Fundamentals of programming and algorithms",
+      "notesCount": 1,
+      "icon": "💻"
+    },
+    {
+      "id": "math201",
+      "code": "MATH201",
+      "name": "Calculus I",
+      "description": "Differential and integral calculus",
+      "notesCount": 2,
+      "icon": "📊"
+    },
+    {
+      "id": "phy101",
+      "code": "PHY101",
+      "name": "Physics Fundamentals",
+      "description": "Basic principles of mechanics and thermodynamics",
+      "notesCount": 0,
+      "icon": "⚛️"
+    },
+    {
+      "id": "eng101",
+      "code": "ENG101",
+      "name": "English Composition",
+      "description": "Writing and communication skills",
+      "notesCount": 0,
+      "icon": "📝"
+    },
+    {
+      "id": "bio101",
+      "code": "BIO101",
+      "name": "Biology Basics",
+      "description": "Introduction to cellular biology",
+      "notesCount": 0,
+      "icon": "🧬"
+    }
+  ]
+}
