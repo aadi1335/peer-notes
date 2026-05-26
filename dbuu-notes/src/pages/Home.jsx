@@ -5,13 +5,27 @@ import { api } from '../api/api'; // Make sure you have this import
 import StarIcon from '@mui/icons-material/Star';
 import SearchOffIcon from '@mui/icons-material/SearchOff';
 import '../css/home.css';
+import bg from '../assets/bg/img (1).jpg';
+import bg1 from '../assets/bg/img (2).png';
+import bg2 from '../assets/bg/img (3).png';
+import bg3 from '../assets/bg/img (4).png';
+import bg4 from '../assets/bg/img (5).jpg';
+
+
 
 const Home = () => {
+  const [background, setBackground] = useState(bg);
   const [searchQuery, setSearchQuery] = useState('');
   const [subjects, setSubjects] = useState([]);
   const [filteredSubjects, setFilteredSubjects] = useState([]);
   const [isLoading, setIsLoading] = useState(true);
   const [searchResults, setSearchResults] = useState(null); // For search results
+
+  useEffect(() => {
+    const bgImages = [bg, bg1, bg2, bg3, bg4];
+    const bgfinal = bgImages[Math.floor(Math.random() * bgImages.length)];
+    setBackground(bgfinal);
+  }, [])
 
   useEffect(() => {
     const fetchData = async () => {
@@ -51,7 +65,7 @@ const Home = () => {
     if (!query.trim()) {
       // If search is empty, show all subjects
       setFilteredSubjects(subjects);
-      setSearchResults(null);
+      setSearchResults(null);  
       setIsLoading(false);
       return;
     }
@@ -84,11 +98,17 @@ const Home = () => {
 
   return (
     <div className="home-container">
+
+      <div className="hero">
+        <img src={background} alt="Hero Image" id="random"/>
+      </div>
+      <div className="glass">
+        
+      </div>
       <div className="home-content">
         <div className="search-section">
           <SearchBar onSearch={handleSearch} />
         </div>
-
         <div className="subjects-section">
           <h2 className="section-title">
             {searchQuery 

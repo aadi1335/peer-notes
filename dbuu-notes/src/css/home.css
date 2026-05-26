@@ -9,6 +9,27 @@
   padding: 0 1rem;
 }
 
+.hero, #random {
+  position: absolute;
+  top: 0;
+  width: 100%;
+  height: 80vh;
+  z-index: -1000;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  object-fit: cover;
+}
+.glass {
+  position: absolute;
+  top: 0;
+  width: 100%;
+  height: 80vh;
+  z-index: -999;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(5px);
+}
+
 .search-section {
   margin-bottom: 3rem;
 }

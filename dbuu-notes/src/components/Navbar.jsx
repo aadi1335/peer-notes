@@ -13,7 +13,7 @@ const Navbar = () => {
       <div className="navbar-container">
         <div className="navbar-toolbar">
           <MenuBookIcon className="navbar-icon" />
-          
+            
           <Link to="/" className="navbar-title">
             PEER_NOTES
           </Link>
